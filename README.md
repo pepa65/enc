@@ -1,4 +1,4 @@
-# Enc v6.0.1
+# Enc v6.0.2
 **Encrypt/decrypt files/directories**
 * Repo: https://github.com/pepa65/enc
 * After: https://github.com/mimoo/eureka
@@ -6,7 +6,7 @@
 
 ## Usage
 ```
-enc v6.0.1 - Encrypt/decrypt files/directories
+enc v6.0.2 - Encrypt/decrypt files/directories
 Usage: enc [-e|--encrypt] [-f|--force] [-h|--help] <path>
     -e|--encrypt:  Force encryption of an already encrypted archive.
     -f|--force:    Replace an existing .enc archive.
