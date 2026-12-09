@@ -18,7 +18,7 @@ import (
 
 var (
 	self    string
-	version = "6.0.2"
+	version = "6.0.3"
 	magic   = []byte{'e', 'n', 'c', '6'}
 )
 
